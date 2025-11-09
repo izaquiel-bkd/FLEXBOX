@@ -1,0 +1,147 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* ======= RESET ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Tahoma, Geneva, sans-serif;
+}
+
+/* ======= CORPO ======= */
+body {
+  background-image: url(img/009.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+/* ======= CABEÇALHO ======= */
+header {
+  background-color: #111;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+header a:hover {
+  color: lightblue;
+}
+
+/* MENU */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+nav ul li a {
+  display: block;
+  padding: 8px 14px;
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  background-color: #888;
+}
+
+/* ======= TÍTULO ======= */
+h3 {
+  text-align: center;
+  font-size: 28px;
+  color: #222;
+  margin: 40px 0 20px 0;
+  text-shadow: 1px 1px 2px #aaa;
+}
+
+/* ======= SEÇÃO FLEXBOX ======= */
+section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* ======= CADA ARTICLE ======= */
+article {
+  background-color: rgba(255, 255, 255, 0.9);
+  width: 30%;
+  min-width: 280px;
+  text-align: center;
+}
+/* IMAGENS */
+article img {
+  width: 100%;
+  height: auto;
+  border-bottom: solid 2px #000;
+}
+
+/* LEGENDA */
+article p {
+  font-weight: bold;
+  font-size: 18px;
+  color: lightblue;
+  text-shadow: 2px 2px 2px #504040;
+  padding: 10px;
+}
+
+/* ======= RESPONSIVIDADE ======= */
+
+@media (max-width: 1462px) {
+  article {
+    width: 45%;
+  }
+}
+
+@media (max-width: 1003px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  article {
+    width: 45%;
+  }
+}
+
+@media (max-width: 645px) {
+  article{
+    width: 90%;
+  }
+ nav {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  nav ul{
+    display: flex;
+   flex-direction: column;
+   align-items: flex-end;
+    background-color: #888;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    gap: 10px;
+  }
+  nav ul li a{
+    width: fit-content;
+  }
+
+}
